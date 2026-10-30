@@ -1,0 +1,12 @@
+[tools]
+go = "1.27.3"
+pulumi = "3.272.0"
+
+[tasks.check]
+description = "Build and vet the SDK"
+dir = "sdk"
+run = ["go build ./...", "go vet ./..."]
+
+[tasks.regen]
+description = "Regenerate sdk/ from the Twilio Terraform provider: mise run regen [version], latest when omitted"
+run = "scripts/regen.sh"

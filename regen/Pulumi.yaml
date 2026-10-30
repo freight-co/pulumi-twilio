@@ -1,0 +1,6 @@
+# A scratch Pulumi project, never applied: pulumi package add only runs inside
+# a project, so scripts/regen.sh runs it here, takes the generated SDK from
+# regen/sdks/, and resets this folder with git.
+name: regen
+description: Scratch project for scripts/regen.sh. Never applied.
+runtime: go

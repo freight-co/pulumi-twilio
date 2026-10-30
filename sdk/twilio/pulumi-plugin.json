@@ -1,0 +1,10 @@
+{
+  "resource": true,
+  "name": "terraform-provider",
+  "version": "1.5.1",
+  "parameterization": {
+    "name": "twilio",
+    "version": "0.18.46",
+    "value": "eyJyZW1vdGUiOnsidXJsIjoicmVnaXN0cnkub3BlbnRvZnUub3JnL3R3aWxpby90d2lsaW8iLCJ2ZXJzaW9uIjoiMC4xOC40NiJ9fQ=="
+  }
+}

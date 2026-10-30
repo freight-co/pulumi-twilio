@@ -1,0 +1,7 @@
+# What the committed SDK in sdk/ was generated from. scripts/regen.sh updates
+# this; the tag scheme that follows from it is in README.md, Versions.
+
+# twilio/twilio in the Terraform Registry.
+provider = "0.18.46"
+# pulumi-terraform-provider, the Pulumi plugin that bridges it.
+bridge = "1.5.1"
